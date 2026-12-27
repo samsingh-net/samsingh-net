@@ -3,7 +3,7 @@
   <img src="assets/banner-light.svg" alt="Hi, I'm Sam. Finance and product, with code. I build tools that make the numbers easy to check." width="100%">
 </picture>
 
-I studied finance and computer science at Rutgers, and I like figuring out how businesses actually work, then building the tools to see it. So far that has meant finance at **Microsoft** and **Amazon**, product at **Sherwin-Williams** and investing at **Prudential**. I also founded the Computer Science Community at Rutgers (1,500+ members).
+I studied finance and computer science at Rutgers, and I like figuring out how businesses actually work, then building the tools to see it. I've interned in finance at **Microsoft** and **Amazon**, in product management at **Sherwin-Williams** and in investing at **Prudential**. I also founded the Rutgers Computer Science Community, which grew past 1,500 members.
 
 ### Try something I built
 
@@ -24,7 +24,7 @@ A daily game. Five messages to talk the seller down, while code owns the price: 
 <td width="50%" valign="top">
 <a href="https://offerfocus.samsingh.net"><img src="assets/offer-focus.jpg" alt="Offer Focus comparing job offers on paper, after tax and after cost of living"></a>
 <br><b><a href="https://offerfocus.samsingh.net">Offer Focus</a></b><br>
-Which job offer really pays more, after tax, stock and cost of living. 250+ users, and nothing you type is sent anywhere.
+Which job offer really pays more, after tax, stock and cost of living. 250+ users, and your offers are saved only in your own browser.
 </td>
 <td width="50%" valign="top">
 <a href="https://samsingh.net/projects/earnings-lens"><img src="assets/earnings-lens.jpg" alt="An Earnings Lens report with a filing citation beside every number"></a>
