@@ -17,7 +17,7 @@ New Jersey as a 3D model you can turn. The taller the town, the higher the rent.
 <td width="50%" valign="top">
 <a href="https://haggle.samsingh.net"><img src="assets/haggle.jpg" alt="A game of Haggle: a DJ at a market stall with a price tag, and the chat beside it"></a>
 <br><b><a href="https://haggle.samsingh.net">Haggle</a></b><br>
-A daily game. Five messages to talk the seller down, while code owns the price: 0 of 34,209 simulated attack games sold below the limit. <a href="https://github.com/samsingh-net/haggle-game">See the code</a>
+A daily game. Five messages to talk the seller down, while code owns the price: 0 of 34,209 simulated attack games sold below the limit.
 </td>
 </tr>
 <tr>
