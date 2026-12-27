@@ -3,7 +3,7 @@
   <img src="assets/banner-light.svg" alt="Hi, I'm Sam. Finance and product, with code. I build tools that make the numbers easy to check." width="100%">
 </picture>
 
-I study finance and computer science at Rutgers, and I like figuring out how businesses actually work, then building the tools to see it. So far that has meant finance at **Microsoft** and **Amazon**, product at **Sherwin-Williams** and investing at **Prudential**. I also founded the Computer Science Community at Rutgers (1,500+ members).
+I'm a Rutgers graduate in finance and computer science. I like figuring out how businesses actually work, then building the tools to see it. So far that has meant finance at **Microsoft** and **Amazon**, product at **Sherwin-Williams** and investing at **Prudential**. I also founded the Computer Science Community at Rutgers (1,500+ members).
 
 ### Try something I built
 
