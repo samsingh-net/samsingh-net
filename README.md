@@ -1,10 +1,8 @@
 <picture>
   <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="assets/github-dark.png">
   <source media="(prefers-reduced-motion: reduce)" srcset="assets/github-light.png">
-  <source media="(max-width: 700px) and (prefers-color-scheme: dark)" srcset="assets/github-dark-moving-phone.webp">
-  <source media="(max-width: 700px)" srcset="assets/github-light-moving-phone.webp">
-  <source media="(prefers-color-scheme: dark)" srcset="assets/github-dark-moving.webp">
-  <img src="assets/github-light-moving.webp" alt="New York skyline with fine flowing lines behind it" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/github-dark-moving.svg">
+  <img src="assets/github-light-moving.svg" alt="New York skyline with fine flowing lines behind it" width="100%">
 </picture>
 
 I'm Sam. I like figuring out how businesses actually work, then building tools that help them run better.
