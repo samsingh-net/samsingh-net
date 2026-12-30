@@ -35,4 +35,4 @@ A daily game. Five messages to talk the seller down, while code owns the price: 
 - **Microsoft, OpenAI Strategy.** Replaced an 18-page manual report with an automated 6-view dashboard in React and TypeScript, with 24 data checks on every refresh.
 - **Amazon, Prime Air.** Replaced manual Excel merges with a SQL and QuickSight dashboard that cut quarterly reviews from 40 to 25 hours. AWS, Stores and Devices use it now.
 
-[samsingh.net](https://samsingh.net) · [LinkedIn](https://linkedin.com/in/samsingh-net) · [sam@samsingh.net](mailto:sam@samsingh.net)
+[samsingh.net](https://samsingh.net) · [Résumé](https://samsingh.net/assets/Sam_Singh_Resume_public.pdf) · [LinkedIn](https://linkedin.com/in/samsingh-net) · [sam@samsingh.net](mailto:sam@samsingh.net)
