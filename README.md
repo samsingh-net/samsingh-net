@@ -16,10 +16,10 @@ Which job offer really pays more, after tax, stock and cost of living. 250+ user
 
 <br clear="left"><br>
 
-<a href="https://jerseyinrelief.samsingh.net"><img align="left" width="360" src="assets/jersey-in-relief.jpg" alt="A 3D model of New Jersey where each town's height is its rent"></a>
+<a href="https://promisedvsdelivered.samsingh.net"><img align="left" width="360" src="assets/promised-vs-delivered.jpg" alt="Promised vs Delivered: 26 AI data centers and whether each opened by its promised date"></a>
 
-**[Jersey in Relief](https://jerseyinrelief.samsingh.net)**<br>
-New Jersey as a 3D model you can turn. The taller the town, the higher the rent. All 564 towns.
+**[Promised vs Delivered](https://promisedvsdelivered.samsingh.net)**<br>
+Did the AI data centers open when they were promised? 26 of them, each with what was said, what happened and the sources.
 
 <br clear="left"><br>
 
