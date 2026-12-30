@@ -18,7 +18,7 @@ Which job offer really pays more, after tax, stock and cost of living. 250+ user
 
 <a href="https://promisedvsdelivered.samsingh.net"><img align="left" width="360" src="assets/promised-vs-delivered.jpg" alt="Promised vs Delivered: 26 AI data centers and whether each opened by its promised date"></a>
 
-**[Promised vs Delivered](https://promisedvsdelivered.samsingh.net)**<br>
+**[Promised vs Delivered](https://promisedvsdelivered.samsingh.net)** · [Code](https://github.com/samsingh-net/promised-vs-delivered)<br>
 Did the AI data centers open when they were promised? 26 of them, each with what was said, what happened and the sources.
 
 <br clear="left"><br>
