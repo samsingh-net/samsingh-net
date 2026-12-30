@@ -11,7 +11,7 @@ I'm Sam. I like figuring out how businesses actually work, then building tools t
 
 <a href="https://offerfocus.samsingh.net"><img align="left" width="360" src="assets/offer-focus.jpg" alt="Offer Focus comparing job offers on paper, after tax and after cost of living"></a>
 
-**[Offer Focus](https://offerfocus.samsingh.net)**<br>
+**[Offer Focus](https://offerfocus.samsingh.net)** · [Code](https://github.com/samsingh-net/offer-focus)<br>
 Which job offer really pays more, after tax, stock and cost of living. 250+ users, and your offers are saved only in your own browser.
 
 <br clear="left"><br>
@@ -25,7 +25,7 @@ New Jersey as a 3D model you can turn. The taller the town, the higher the rent.
 
 <a href="https://haggle.samsingh.net"><img align="left" width="360" src="assets/haggle.jpg" alt="A game of Haggle: a DJ at a market stall with a price tag, and the chat beside it"></a>
 
-**[Haggle](https://haggle.samsingh.net)**<br>
+**[Haggle](https://haggle.samsingh.net)** · [Code](https://github.com/samsingh-net/haggle-game)<br>
 A daily game. Five messages to talk the seller down, while code owns the price: 0 of 34,209 simulated attack games sold below the limit.
 
 <br clear="left"><br>
